@@ -1,0 +1,738 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AegisWork Technologies | Ciberseguridad & Telemetría Ética</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap"
+        rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        mono: ['JetBrains Mono', 'monospace'],
+                    },
+                    colors: {
+                        brand: {
+                            50: '#fff9f2',  // Floral White
+                            100: '#73ba9b', // Muted Teal
+                            500: '#003e1f', // Deep Forest
+                            600: '#ba2d0b', // Brick Ember
+                            700: '#110305', // Coffee Bean
+                        },
+                        dark: {
+                            800: '#003e1f', // Deep Forest
+                            900: '#110305', // Coffee Bean
+                            950: '#110305', // Coffee Bean
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+
+<body class="bg-dark-950 text-slate-300 font-sans antialiased selection:bg-brand-100 selection:text-dark-950">
+
+    <!-- BARRA DE NAVEGACIÓN -->
+    <nav class="fixed top-0 left-0 right-0 z-50 bg-dark-900/80 backdrop-blur-md border-b border-brand-500/20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <div class="flex items-center space-x-3">
+                <div class="bg-brand-100/10 p-2 rounded-xl border border-brand-100/20 text-brand-100">
+                    <i data-lucide="shield-check" class="w-6 h-6"></i>
+                </div>
+                <span class="font-bold text-xl text-brand-50 tracking-tight">Aegis<span
+                        class="text-brand-100">Work</span></span>
+            </div>
+
+            <div class="hidden lg:flex items-center space-x-8 text-sm font-medium">
+                <a href="#servicios" class="hover:text-brand-100 transition-colors">Servicios</a>
+                <a href="#supervision" class="hover:text-brand-100 transition-colors">Supervisión Ética</a>
+                <a href="#soc-demo" class="hover:text-brand-100 transition-colors">Simulador SOC</a>
+                <a href="#policy-generator" class="hover:text-brand-100 transition-colors">Creador Políticas</a>
+                <a href="#precios" class="hover:text-brand-100 transition-colors">Precios</a>
+                <a href="#compromiso" class="text-brand-100 flex items-center gap-1.5 hover:underline">
+                    <i data-lucide="heart-handshake" class="w-4 h-4"></i>
+                    Compromiso Ético
+                </a>
+            </div>
+
+            <div class="flex items-center space-x-4">
+                <a href="#precios"
+                    class="bg-brand-600 hover:bg-brand-600/90 text-brand-50 font-semibold px-5 py-2.5 rounded-lg text-sm transition-all shadow-lg shadow-brand-600/20 hover:shadow-brand-600/40">
+                    Comenzar Ahora
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="pt-36 pb-20 md:pt-48 md:pb-32 overflow-hidden relative">
+        <div
+            class="absolute inset-0 bg-[radial-gradient(ellipse_80%_80%_at_50%_-20%,rgba(115,186,155,0.15),rgba(255,255,255,0))]">
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="max-w-3xl mx-auto text-center space-y-8">
+                <div
+                    class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-dark-900 border border-brand-500/30 text-xs font-medium text-brand-100">
+                    <span class="flex h-2 w-2 rounded-full bg-brand-600 animate-pulse"></span>
+                    Ciberseguridad Humana & Anti-Bossware
+                </div>
+
+                <h1 class="text-4xl sm:text-6xl font-extrabold text-brand-50 tracking-tight leading-none">
+                    Protege tu empresa sin <span
+                        class="text-transparent bg-clip-text bg-gradient-to-r from-brand-100 to-brand-50">vulnerar a
+                        tu equipo.</span>
+                </h1>
+
+                <p class="text-lg sm:text-xl text-slate-300 font-normal">
+                    Plataforma de telemetría operativa y ciberseguridad Zero-Trust diseñada bajo principios de
+                    confidencialidad estricta, transparencia bilateral y respeto a la privacidad del teletrabajador.
+                </p>
+
+                <div class="flex flex-col sm:flex-row items-center justify-center gap-4 pt-4">
+                    <a href="#precios"
+                        class="w-full sm:w-auto bg-brand-600 hover:bg-brand-600/90 text-brand-50 font-bold px-8 py-4 rounded-xl transition-all shadow-xl shadow-brand-600/20">
+                        Calcular Tarifa Transparente
+                    </a>
+                    <button onclick="openManifestoModal()"
+                        class="w-full sm:w-auto bg-dark-900 hover:bg-dark-800 text-brand-50 border border-brand-500/40 font-semibold px-8 py-4 rounded-xl transition-all flex items-center justify-center gap-2">
+                        <i data-lucide="file-text" class="w-4 h-4 text-brand-100"></i>
+                        Leer Manifiesto Ético
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- COMPARATIVA ÉTICA -->
+    <section class="py-12 bg-dark-900 border-y border-brand-500/20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- Lo que Rechazamos -->
+                <div class="bg-dark-950 p-6 rounded-2xl border border-brand-600/30">
+                    <h3 class="text-brand-600 font-bold text-lg flex items-center gap-2 mb-4">
+                        <i data-lucide="x-circle" class="w-5 h-5"></i> Lo que AegisWork JAMÁS implementará (Anti-Bossware)
+                    </h3>
+                    <ul class="space-y-3 text-sm text-slate-400">
+                        <li class="flex items-start gap-2">
+                            <span class="text-brand-600 font-bold">✕</span>
+                            <span><strong>Keyloggers o registro de teclas:</strong> No grabamos contenido escrito ni contraseñas.</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <span class="text-brand-600 font-bold">✕</span>
+                            <span><strong>Capturas de pantalla e invasión de webcam:</strong> Cero fotos encubiertas a la pantalla o al rostro del usuario.</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <span class="text-brand-600 font-bold">✕</span>
+                            <span><strong>Rastreo de red doméstica:</strong> Tu tráfico personal, dispositivos Smart TV o móviles privados quedan fuera de alcance.</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Lo que Ofrecemos -->
+                <div class="bg-dark-950 p-6 rounded-2xl border border-brand-100/30">
+                    <h3 class="text-brand-100 font-bold text-lg flex items-center gap-2 mb-4">
+                        <i data-lucide="check-circle-2" class="w-5 h-5"></i> Supervisión Transparente y Objetiva
+                    </h3>
+                    <ul class="space-y-3 text-sm text-slate-400">
+                        <li class="flex items-start gap-2">
+                            <span class="text-brand-100 font-bold">✓</span>
+                            <span><strong>Telemetría por Hitos y Entregables:</strong> Medición de avance de proyectos conectada a Jira, GitHub o Trello.</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <span class="text-brand-100 font-bold">✓</span>
+                            <span><strong>Control de Tráfico de Red Corporativo:</strong> Inspección de dominios en busca de malware y filtración de datos (DLP).</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <span class="text-brand-100 font-bold">✓</span>
+                            <span><strong>Vista Espejo Bilateral:</strong> El trabajador ve exactamente los mismos datos e informes que ve la gerencia.</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MÓDULOS DE SERVICIO -->
+    <section id="servicios" class="py-20 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <h2 class="text-xs font-mono uppercase tracking-widest text-brand-100 mb-2">// Módulos Principales</h2>
+                <p class="text-3xl font-bold text-brand-50">Soluciones de Ciberseguridad y Telemetría Ética</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-dark-900 p-8 rounded-2xl border border-brand-500/30 hover:border-brand-100/50 transition-all group">
+                    <div class="bg-brand-100/10 w-12 h-12 rounded-xl flex items-center justify-center text-brand-100 mb-6 group-hover:bg-brand-100 group-hover:text-dark-950 transition-all">
+                        <i data-lucide="shield" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-brand-50 mb-3">Aegis Endpoint Shield</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed mb-4">
+                        Protección activa contra malware, phishing y prevención de fuga de datos corporativos (DLP).
+                        Enfocado estrictamente en contenedores empresariales.
+                    </p>
+                    <span class="inline-flex items-center gap-1 text-xs font-mono text-brand-100">
+                        <i data-lucide="check" class="w-3.5 h-3.5"></i> Aislamiento de red personal
+                    </span>
+                </div>
+
+                <div class="bg-dark-900 p-8 rounded-2xl border border-brand-500/30 hover:border-brand-100/50 transition-all group">
+                    <div class="bg-brand-100/10 w-12 h-12 rounded-xl flex items-center justify-center text-brand-100 mb-6 group-hover:bg-brand-100 group-hover:text-dark-950 transition-all">
+                        <i data-lucide="activity" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-brand-50 mb-3">Aegis WorkFlow Telemetry</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed mb-4">
+                        Medición de rendimiento basada en entregables y cumplimiento de objetivos. Elimina keyloggers,
+                        cámaras encendidas y capturas de pantalla invasivas.
+                    </p>
+                    <span class="inline-flex items-center gap-1 text-xs font-mono text-brand-100">
+                        <i data-lucide="check" class="w-3.5 h-3.5"></i> Cero monitoreo personal
+                    </span>
+                </div>
+
+                <div class="bg-dark-900 p-8 rounded-2xl border border-brand-500/30 hover:border-brand-100/50 transition-all group">
+                    <div class="bg-brand-100/10 w-12 h-12 rounded-xl flex items-center justify-center text-brand-100 mb-6 group-hover:bg-brand-100 group-hover:text-dark-950 transition-all">
+                        <i data-lucide="cpu" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-brand-50 mb-3">Threat & Risk Analytics</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed mb-4">
+                        Consola para la detección de anomalías de red, accesos no autorizados e indicadores tempranos de
+                        sobrecarga laboral (*burnout*) en equipos remotos.
+                    </p>
+                    <span class="inline-flex items-center gap-1 text-xs font-mono text-brand-100">
+                        <i data-lucide="check" class="w-3.5 h-3.5"></i> Alertas preventivas de fatiga
+                    </span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SUPERVISIÓN DE PRODUCTIVIDAD Y TRÁFICO -->
+    <section id="supervision" class="py-20 bg-dark-900/50 border-y border-brand-500/20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <h2 class="text-xs font-mono uppercase tracking-widest text-brand-100 mb-2">// Supervisión Operativa Ética</h2>
+                <p class="text-3xl font-bold text-brand-50">Control de Productividad & Tráfico sin Invasión</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="bg-dark-900 border border-brand-500/30 rounded-2xl p-6 space-y-4">
+                    <div class="flex items-center gap-3">
+                        <div class="p-3 bg-brand-100/10 rounded-xl text-brand-100">
+                            <i data-lucide="network" class="w-6 h-6"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-brand-50 text-lg">Inspección de Tráfico y DNS Filtrado</h3>
+                            <span class="text-xs font-mono text-brand-100">Segmentación VPN / Tunneling Split</span>
+                        </div>
+                    </div>
+                    <p class="text-slate-400 text-sm leading-relaxed">
+                        Supervisamos la actividad web exclusivamente dentro del túnel corporativo para detectar descargas no autorizadas y exfiltración de datos.
+                    </p>
+                </div>
+
+                <div class="bg-dark-900 border border-brand-500/30 rounded-2xl p-6 space-y-4">
+                    <div class="flex items-center gap-3">
+                        <div class="p-3 bg-brand-100/10 rounded-xl text-brand-100">
+                            <i data-lucide="layout-grid" class="w-6 h-6"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-brand-50 text-lg">Agrupación por Categorías de Trabajo</h3>
+                            <span class="text-xs font-mono text-brand-100">Cero lectura de contenidos</span>
+                        </div>
+                    </div>
+                    <p class="text-slate-400 text-sm leading-relaxed">
+                        Registra tiempo invertido por tipo de software (IDE, correo, diseño) sin almacenar títulos de ventana ni el contenido de archivos.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- NUEVO MÓDULO INTERACTIVO 1: SIMULADOR SOC / TERMINAL DE EVENTOS EN VIVO -->
+    <section id="soc-demo" class="py-20 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <h2 class="text-xs font-mono uppercase tracking-widest text-brand-100 mb-2">// Interacción Técnica en Tiempo Real</h2>
+                <p class="text-3xl font-bold text-brand-50">Simulador SOC: Telemetría vs Invasión Privada</p>
+                <p class="text-slate-400 text-sm mt-2">Prueba cómo responde el motor AegisWork ante diferentes eventos del sistema.</p>
+            </div>
+
+            <div class="bg-dark-900 border border-brand-500/40 rounded-3xl p-6 lg:p-8 font-mono shadow-2xl">
+                <!-- Barra superior de la consola -->
+                <div class="flex flex-wrap items-center justify-between border-b border-brand-500/20 pb-4 gap-4">
+                    <div class="flex items-center space-x-2">
+                        <span class="w-3 h-3 bg-red-500/80 rounded-full inline-block"></span>
+                        <span class="w-3 h-3 bg-yellow-500/80 rounded-full inline-block"></span>
+                        <span class="w-3 h-3 bg-green-500/80 rounded-full inline-block"></span>
+                        <span class="text-xs text-slate-400 ml-2">aegiswork-agent-daemon v4.2.0-secure</span>
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <button onclick="injectLog('exfiltration')" class="bg-brand-600 hover:bg-brand-600/80 text-brand-50 text-xs px-3 py-1.5 rounded transition-all">
+                            Simular Fuga de Datos
+                        </button>
+                        <button onclick="injectLog('bossware')" class="bg-dark-950 hover:bg-dark-800 text-brand-100 border border-brand-500/40 text-xs px-3 py-1.5 rounded transition-all">
+                            Simular Intento de Espionaje
+                        </button>
+                        <button onclick="clearTerminal()" class="text-xs text-slate-500 hover:text-slate-300">
+                            Limpiar
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Ventana de Logs Terminal -->
+                <div id="terminalConsole" class="h-64 overflow-y-auto my-4 space-y-2 text-xs text-slate-300 p-2 bg-dark-950 rounded-xl border border-brand-500/20">
+                    <p><span class="text-brand-100">[SYSTEM]</span> AegisWork Security Core initialized.</p>
+                    <p><span class="text-brand-100">[SPLIT-TUNNEL]</span> Personal network interface isolated (192.168.1.0/24).</p>
+                    <p><span class="text-brand-100">[POLICY]</span> Anti-keylogger active: Hooking attempts will be automatically denied.</p>
+                </div>
+
+                <div class="text-[11px] text-slate-500 flex justify-between items-center pt-2 border-t border-brand-500/20">
+                    <span>Estado: <span class="text-brand-100 font-bold">PROTEGIDO Y TRANSPARENTE</span></span>
+                    <span>Modo: Zero-Trust Telemetry</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- NUEVO MÓDULO INTERACTIVO 2: GENERADOR DE POLÍTICAS DE TELETRABAJO ÉTICO -->
+    <section id="policy-generator" class="py-20 bg-dark-900/50 border-y border-brand-500/20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <h2 class="text-xs font-mono uppercase tracking-widest text-brand-100 mb-2">// Herramienta Gratuita para HR & Legal</h2>
+                <p class="text-3xl font-bold text-brand-50">Generador de Políticas de Teletrabajo Ético</p>
+                <p class="text-slate-400 text-sm mt-2">Configura los parámetros de tu empresa y genera un documento en formato Markdown listo para firmar con tu equipo.</p>
+            </div>
+
+            <div class="grid lg:grid-cols-2 gap-8 items-start">
+                <!-- Formulario de Configuración -->
+                <div class="bg-dark-900 border border-brand-500/30 rounded-3xl p-6 space-y-6">
+                    <h3 class="text-lg font-bold text-brand-50 flex items-center gap-2">
+                        <i data-lucide="sliders" class="w-5 h-5 text-brand-100"></i> Parámetros Operativos
+                    </h3>
+
+                    <div>
+                        <label class="block text-xs font-mono text-slate-300 mb-2">Nombre de la Organización:</label>
+                        <input type="text" id="policyCompanyName" value="TechCorp Solutions" class="w-full bg-dark-950 border border-brand-500/30 text-brand-50 rounded-lg p-2.5 text-sm outline-none focus:border-brand-100">
+                    </div>
+
+                    <div>
+                        <label class="block text-xs font-mono text-slate-300 mb-2">Horario de Desconexión Digital Obligatoria:</label>
+                        <select id="policySchedule" class="w-full bg-dark-950 border border-brand-500/30 text-brand-50 rounded-lg p-2.5 text-sm outline-none focus:border-brand-100">
+                            <option value="18:00 hrs">18:00 hrs (Jornada Standard 8h)</option>
+                            <option value="19:00 hrs">19:00 hrs (Jornada Flexible)</option>
+                            <option value="Estricto según Contrato Individual">Estricto por Contrato Individual</option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <label class="block text-xs font-mono text-slate-300 mb-2">Nivel de Transparencia de Métricas:</label>
+                        <select id="policyTransparency" class="w-full bg-dark-950 border border-brand-500/30 text-brand-50 rounded-lg p-2.5 text-sm outline-none focus:border-brand-100">
+                            <option value="100% Co-Transparencia Bilateral (Recomendado)">100% Co-Transparencia Bilateral (Misma vista)</option>
+                            <option value="Auditoría Semestral con Representantes Laborales">Auditoría Semestral</option>
+                        </select>
+                    </div>
+
+                    <button onclick="updateGeneratedPolicy()" class="w-full bg-brand-500 hover:bg-brand-500/80 text-brand-50 font-bold py-3 rounded-xl transition-all border border-brand-100/20 text-sm">
+                        Re-generar Borrador de Política
+                    </button>
+                </div>
+
+                <!-- Previsualizador de Borrador -->
+                <div class="bg-dark-950 border border-brand-500/30 rounded-3xl p-6 space-y-4">
+                    <div class="flex justify-between items-center border-b border-brand-500/20 pb-3">
+                        <span class="text-xs font-mono text-brand-100 flex items-center gap-2">
+                            <i data-lucide="file-code" class="w-4 h-4"></i> BORRADOR DE POLÍTICA (MARKDOWN)
+                        </span>
+                        <button onclick="copyPolicyToClipboard()" class="text-xs bg-dark-900 border border-brand-500/40 px-3 py-1 rounded text-slate-300 hover:text-brand-50 flex items-center gap-1">
+                            <i data-lucide="copy" class="w-3.5 h-3.5"></i> Copiar
+                        </button>
+                    </div>
+
+                    <textarea id="policyOutput" readonly class="w-full h-72 bg-transparent text-slate-300 font-mono text-xs leading-relaxed outline-none resize-none"></textarea>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CUMPLIMIENTO REGULATORIO Y CERTIFICACIONES -->
+    <section class="py-16 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-dark-900 border border-brand-500/30 rounded-3xl p-8">
+                <div class="text-center mb-8">
+                    <h3 class="text-xl font-bold text-brand-50">Cumplimiento Normativo Garantizado</h3>
+                    <p class="text-xs text-slate-400 mt-1">Nuestra arquitectura cumple por diseño con las legislaciones de protección de datos más estrictas.</p>
+                </div>
+
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+                    <div class="p-4 bg-dark-950 rounded-2xl border border-brand-500/20 space-y-1">
+                        <span class="text-brand-100 font-bold text-lg block">ISO 27001</span>
+                        <span class="text-[11px] text-slate-400">Seguridad de la Información</span>
+                    </div>
+                    <div class="p-4 bg-dark-950 rounded-2xl border border-brand-500/20 space-y-1">
+                        <span class="text-brand-100 font-bold text-lg block">SOC 2 Type II</span>
+                        <span class="text-[11px] text-slate-400">Auditoría Operativa</span>
+                    </div>
+                    <div class="p-4 bg-dark-950 rounded-2xl border border-brand-500/20 space-y-1">
+                        <span class="text-brand-100 font-bold text-lg block">GDPR / RGPD</span>
+                        <span class="text-[11px] text-slate-400">Privacidad Europea Compliant</span>
+                    </div>
+                    <div class="p-4 bg-dark-950 rounded-2xl border border-brand-500/20 space-y-1">
+                        <span class="text-brand-100 font-bold text-lg block">LFPDPPP</span>
+                        <span class="text-[11px] text-slate-400">Ley de Datos Personales</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PRECIOS -->
+    <section id="precios" class="py-20 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <h2 class="text-xs font-mono uppercase tracking-widest text-brand-100 mb-2">// Justicia Conmutativa</h2>
+                <p class="text-3xl font-bold text-brand-50">Transparencia Total en Precios y SLA</p>
+            </div>
+
+            <!-- Calculadora -->
+            <div class="bg-dark-900 border border-brand-500/30 rounded-3xl p-8 mb-12 max-w-4xl mx-auto shadow-2xl">
+                <div class="grid md:grid-cols-2 gap-8 items-center">
+                    <div>
+                        <h3 class="text-xl font-bold text-brand-50 mb-4">Calculadora de Tarifa Justa</h3>
+                        <div class="space-y-6">
+                            <div>
+                                <label class="block text-sm font-medium text-slate-300 mb-2">
+                                    Número de Empleados: <span id="userCountText" class="text-brand-100 font-bold">25</span>
+                                </label>
+                                <input type="range" id="userSlider" min="5" max="500" value="25" step="5"
+                                    class="w-full h-2 bg-brand-500/40 rounded-lg appearance-none cursor-pointer accent-brand-100">
+                            </div>
+
+                            <div>
+                                <label class="block text-sm font-medium text-slate-300 mb-2">Selecciona la Categoria:</label>
+                                <select id="planType"
+                                    class="w-full bg-dark-950 border border-brand-500/30 text-brand-50 rounded-lg p-3 text-sm focus:border-brand-100 outline-none">
+                                    <option value="8">Startup / Pyme ($160 MXN / usuario)</option>
+                                    <option value="14">Enterprise ($280 MXN / usuario)</option>
+                                    <option value="6">Gubernamental / ONG ($120 MXN / usuario)</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-dark-950 p-6 rounded-2xl border border-brand-500/30 text-center space-y-4">
+                        <p class="text-slate-400 text-xs font-mono uppercase">Inversión Mensual Estimada</p>
+                        <div class="text-4xl font-extrabold text-brand-50">$<span id="totalCost">200</span> <span
+                                class="text-sm font-normal text-slate-400">MXN/mes</span></div>
+
+                        <div class="border-t border-brand-500/20 pt-4 text-xs text-left space-y-2 font-mono text-slate-400">
+                            <p class="text-slate-300 font-sans font-semibold mb-1">Desglose de Justicia Conmutativa:</p>
+                            <div class="flex justify-between">
+                                <span>Infraestructura Nubelar (45%):</span>
+                                <span id="costInfra" class="text-brand-50">$1800 MXN</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span>Soporte & Actualizaciones (33%):</span>
+                                <span id="costSupport" class="text-brand-50">$1320 MXN</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span>Margen Razonable AegisWork (22%):</span>
+                                <span id="costMargin" class="text-brand-100">$880 MXN</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tabla Planes -->
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-dark-900 rounded-2xl border border-brand-500/30 p-6 flex flex-col justify-between">
+                    <div>
+                        <h4 class="text-lg font-bold text-brand-50">Startup / Pyme</h4>
+                        <p class="text-3xl font-extrabold text-brand-50 my-4">$160 <span class="text-xs text-slate-400 font-normal">MXN/usuario/mes</span></p>
+                        <ul class="space-y-3 text-sm text-slate-400 mb-6">
+                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-brand-100"></i> Seg. Endpoint + Analítica Básica</li>
+                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-brand-100"></i> SLA de 99.5% Disponibilidad</li>
+                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-brand-100"></i> Sin permanencia forzosa</li>
+                        </ul>
+                    </div>
+                    <button class="w-full bg-brand-500 hover:bg-brand-500/80 text-brand-50 font-medium py-2.5 rounded-lg text-sm transition-all border border-brand-100/20">Seleccionar Plan</button>
+                </div>
+
+                <div class="bg-dark-900 rounded-2xl border border-brand-100/60 p-6 flex flex-col justify-between relative shadow-xl shadow-brand-100/5">
+                    <span class="absolute -top-3 right-6 bg-brand-600 text-brand-50 font-bold text-[10px] uppercase px-2.5 py-0.5 rounded-full">Recomendado</span>
+                    <div>
+                        <h4 class="text-lg font-bold text-brand-50">Enterprise</h4>
+                        <p class="text-3xl font-extrabold text-brand-50 my-4">$280 <span class="text-xs text-slate-400 font-normal">MXN/usuario/mes</span></p>
+                        <ul class="space-y-3 text-sm text-slate-400 mb-6">
+                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-brand-100"></i> Zero-Trust Completo + DLP</li>
+                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-brand-100"></i> SLA de 99.9% Garantizado</li>
+                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-brand-100"></i> Auditoría Transparente Semestral</li>
+                        </ul>
+                    </div>
+                    <button class="w-full bg-brand-600 hover:bg-brand-600/90 text-brand-50 font-bold py-2.5 rounded-lg text-sm transition-all shadow-md shadow-brand-600/30">Seleccionar Plan</button>
+                </div>
+
+                <div class="bg-dark-900 rounded-2xl border border-brand-500/30 p-6 flex flex-col justify-between">
+                    <div>
+                        <h4 class="text-lg font-bold text-brand-50">Gubernamental / ONG</h4>
+                        <p class="text-3xl font-extrabold text-brand-50 my-4">$120 <span class="text-xs text-slate-400 font-normal">MXN/usuario/mes</span></p>
+                        <ul class="space-y-3 text-sm text-slate-400 mb-6">
+                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-brand-100"></i> Solución Integral Adaptada</li>
+                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-brand-100"></i> SLA de 99.9% Disponibilidad</li>
+                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-brand-100"></i> Tarifa Social Ajustada al Costo</li>
+                        </ul>
+                    </div>
+                    <button class="w-full bg-brand-500 hover:bg-brand-500/80 text-brand-50 font-medium py-2.5 rounded-lg text-sm transition-all border border-brand-100/20">Solicitar Acceso</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- NUEVO MÓDULO INTERACTIVO 3: F.A.Q. PREGUNTAS FRECUENTES ACCORDION -->
+    <section class="py-20 bg-dark-900/50 border-t border-brand-500/20">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-xs font-mono uppercase tracking-widest text-brand-100 mb-2">// Respuestas Claras</h2>
+                <p class="text-3xl font-bold text-brand-50">Preguntas Frecuentes</p>
+            </div>
+
+            <div class="space-y-4">
+                <div class="bg-dark-900 border border-brand-500/30 rounded-2xl p-5 cursor-pointer" onclick="toggleFaq(1)">
+                    <div class="flex justify-between items-center">
+                        <h4 class="font-bold text-brand-50 text-sm">¿Cómo garantiza AegisWork que no se registren mis contraseñas o chats personales?</h4>
+                        <i data-lucide="chevron-down" id="faqIcon1" class="w-4 h-4 text-brand-100 transition-transform"></i>
+                    </div>
+                    <p id="faqAnswer1" class="hidden text-xs text-slate-400 mt-3 leading-relaxed">
+                        Nuestra arquitectura no posee ningún driver de interceptación de teclado (keylogger). Toda la telemetría se basa en APIs de alto nivel del sistema operativo que leen únicamente el identificador del proceso activo (p. ej. `code.exe` o `slack.exe`), descartando entradas de texto o pulsaciones.
+                    </p>
+                </div>
+
+                <div class="bg-dark-900 border border-brand-500/30 rounded-2xl p-5 cursor-pointer" onclick="toggleFaq(2)">
+                    <div class="flex justify-between items-center">
+                        <h4 class="font-bold text-brand-50 text-sm">¿Qué ocurre si el empleado trabaja desde su propia computadora personal (BYOD)?</h4>
+                        <i data-lucide="chevron-down" id="faqIcon2" class="w-4 h-4 text-brand-100 transition-transform"></i>
+                    </div>
+                    <p id="faqAnswer2" class="hidden text-xs text-slate-400 mt-3 leading-relaxed">
+                        AegisWork opera dentro de un contenedor virtual aislado o perfil de usuario corporativo. Cuando el usuario cierra la sesión de trabajo o finaliza su horario laboral, todos los procesos del agente entran en modo suspendido sin acceder al disco o red personal.
+                    </p>
+                </div>
+
+                <div class="bg-dark-900 border border-brand-500/30 rounded-2xl p-5 cursor-pointer" onclick="toggleFaq(3)">
+                    <div class="flex justify-between items-center">
+                        <h4 class="font-bold text-brand-50 text-sm">¿Cómo se calcula el Margen de Justicia Conmutativa?</h4>
+                        <i data-lucide="chevron-down" id="faqIcon3" class="w-4 h-4 text-brand-100 transition-transform"></i>
+                    </div>
+                    <p id="faqAnswer3" class="hidden text-xs text-slate-400 mt-3 leading-relaxed">
+                        Publicamos de manera transparente la estructura de costos de los servidores en la nube y el soporte técnico humano. El 22% del margen cubre la investigación continua en ciberseguridad sin inflar artificialmente las tarifas corporativas.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- COMPROMISO ÉTICO -->
+    <section id="compromiso" class="py-20 relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="bg-gradient-to-br from-brand-500/20 via-dark-900 to-dark-900 border border-brand-500/40 rounded-3xl p-8 sm:p-12">
+                <div class="max-w-3xl mx-auto text-center space-y-6">
+                    <div class="inline-flex p-3 bg-brand-100/10 rounded-2xl text-brand-100 mb-2">
+                        <i data-lucide="heart-handshake" class="w-8 h-8"></i>
+                    </div>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-brand-50">Sección Visible: "Nuestro Compromiso Ético"</h2>
+                    <p class="text-slate-300 leading-relaxed">
+                        Creemos firmemente que la vigilancia masiva destruye la cultura de innovación. Declaramos abiertamente nuestra postura ante clientes, usuarios y el mercado global.
+                    </p>
+
+                    <div class="pt-6">
+                        <button onclick="openManifestoModal()" class="bg-brand-600 hover:bg-brand-600/90 text-brand-50 font-bold px-8 py-3.5 rounded-xl transition-all shadow-lg shadow-brand-600/20">
+                            Ver Decálogo de Derechos del Teletrabajador
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-dark-950 border-t border-brand-500/20 py-12 text-sm text-slate-500">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center gap-6">
+            <div class="flex items-center space-x-3">
+                <div class="bg-brand-100/10 p-1.5 rounded-lg text-brand-100">
+                    <i data-lucide="shield-check" class="w-5 h-5"></i>
+                </div>
+                <span class="font-bold text-brand-50">AegisWork Technologies</span>
+            </div>
+
+            <p class="text-xs text-center md:text-left">
+                &copy; 2026 AegisWork Technologies Inc. Ciberseguridad & Telemetría Ética.
+            </p>
+
+            <div class="flex space-x-6 text-xs">
+                <a href="#privacidad" class="hover:text-slate-300">Privacidad</a>
+                <a href="#precios" class="hover:text-slate-300">Justicia Conmutativa</a>
+                <a href="#compromiso" class="hover:text-slate-300">Manifiesto</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- MODAL MANIFIESTO ÉTICO -->
+    <div id="manifestoModal" class="fixed inset-0 z-50 bg-black/80 backdrop-blur-sm hidden flex items-center justify-center p-4">
+        <div class="bg-dark-900 border border-brand-500/40 rounded-3xl max-w-2xl w-full p-8 relative max-h-[90vh] overflow-y-auto">
+            <button onclick="closeManifestoModal()" class="absolute top-6 right-6 text-slate-400 hover:text-white">
+                <i data-lucide="x" class="w-6 h-6"></i>
+            </button>
+
+            <div class="space-y-6">
+                <div class="flex items-center gap-3">
+                    <div class="bg-brand-100/10 p-2 rounded-xl text-brand-100">
+                        <i data-lucide="file-text" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-brand-50">Manifiesto Ético AegisWork</h3>
+                </div>
+
+                <div class="prose prose-invert text-sm text-slate-300 space-y-4">
+                    <p class="font-semibold text-brand-100">Principios Inviolables de Operación Tecnológica:</p>
+                    <ol class="list-decimal pl-5 space-y-2 text-slate-300">
+                        <li><strong>Dignidad Humana sobre Métricas Ficticias:</strong> La productividad se mide exclusivamente por entregables alcanzados, jamás por el movimiento continuo del ratón.</li>
+                        <li><strong>Consentimiento Informado Real:</strong> El usuario final sabrá exactamente cuándo el software está analizando tráfico corporativo y cuándo se encuentra inactivo.</li>
+                        <li><strong>Inviolabilidad de la Vida Doméstica:</strong> AegisWork no analizará redes personales, dispositivos IoT externos ni datos de familiares del usuario.</li>
+                        <li><strong>Derecho a la Desconexión Digital:</strong> El sistema suspende la telemetría fuera de los horarios estipulados en el contrato laboral.</li>
+                    </ol>
+                </div>
+
+                <div class="pt-4 border-t border-brand-500/20 flex justify-end">
+                    <button onclick="closeManifestoModal()" class="bg-brand-500 hover:bg-brand-500/80 text-brand-50 font-medium px-6 py-2.5 rounded-xl text-sm transition-all border border-brand-100/20">
+                        Entendido y Cerrar
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- LÓGICA INTERACTIVA VANILLA JS -->
+    <script>
+        // Inicialización Lucide Icons
+        lucide.createIcons();
+
+        // 1. Calculadora de Precios
+        const userSlider = document.getElementById('userSlider');
+        const userCountText = document.getElementById('userCountText');
+        const planType = document.getElementById('planType');
+        const totalCost = document.getElementById('totalCost');
+        const costInfra = document.getElementById('costInfra');
+        const costSupport = document.getElementById('costSupport');
+        const costMargin = document.getElementById('costMargin');
+
+        function updatePricing() {
+            const users = parseInt(userSlider.value);
+            const pricePerUser = parseInt(planType.value);
+            const total = users * pricePerUser;
+
+            userCountText.textContent = users;
+            totalCost.textContent = total.toLocaleString();
+
+            costInfra.textContent = `$${Math.round(total * 0.45).toLocaleString()} MXN`;
+            costSupport.textContent = `$${Math.round(total * 0.33).toLocaleString()} MXN`;
+            costMargin.textContent = `$${Math.round(total * 0.22).toLocaleString()} MXN`;
+        }
+
+        userSlider.addEventListener('input', updatePricing);
+        planType.addEventListener('change', updatePricing);
+
+        // 2. Control de Modales
+        function openManifestoModal() {
+            document.getElementById('manifestoModal').classList.remove('hidden');
+        }
+
+        function closeManifestoModal() {
+            document.getElementById('manifestoModal').classList.add('hidden');
+        }
+
+        // 3. Simulador SOC (Terminal Logs)
+        const terminalConsole = document.getElementById('terminalConsole');
+
+        function injectLog(type) {
+            const timestamp = new Date().toLocaleTimeString();
+            let logHTML = '';
+
+            if (type === 'exfiltration') {
+                logHTML = `<p><span class="text-brand-600">[ALERT ${timestamp}]</span> DLP Policy: Large upload detected to unauthorized endpoint (185.220.101.4). <span class="text-brand-100">BLOCKED (0 KB leaked)</span>.</p>`;
+            } else if (type === 'bossware') {
+                logHTML = `<p><span class="text-yellow-500">[WARN ${timestamp}]</span> Unauthorized process attempted API keylogging / webcam capture. <span class="text-brand-600">DENIED BY ETHICAL KERNEL</span>.</p>`;
+            }
+
+            terminalConsole.innerHTML += logHTML;
+            terminalConsole.scrollTop = terminalConsole.scrollHeight;
+        }
+
+        function clearTerminal() {
+            terminalConsole.innerHTML = `<p><span class="text-brand-100">[SYSTEM]</span> Terminal logs cleared.</p>`;
+        }
+
+        // 4. Generador de Políticas en Markdown
+        function updateGeneratedPolicy() {
+            const company = document.getElementById('policyCompanyName').value || 'Empresa';
+            const schedule = document.getElementById('policySchedule').value;
+            const transparency = document.getElementById('policyTransparency').value;
+
+            const markdown = `# POLÍTICA DE TELETRABAJO Y PRIVACIDAD DE DATOS
+**Organización:** ${company}
+**Fecha de Vigencia:** 2026
+
+## 1. Alcance de la Telemetría
+La empresa ${company} utiliza la plataforma **AegisWork Technologies** para la protección de activos digitales.
+
+- **Monitoreo Permitido:** Tráfico web corporativo, tiempo invertido por categoría de software y cumplimiento de entregables.
+- **Exclusiones Estrictas:** Teclas presionadas (keylogging), capturas de pantalla, uso de webcam, tráfico de red personal.
+
+## 2. Horarios y Desconexión Digital
+La transmisión de datos se suspenderá automáticamente a las **${schedule}**.
+
+## 3. Co-Transparencia
+Se garantiza **${transparency}**. El colaborador tiene acceso permanente al mismo panel de datos.`;
+
+            document.getElementById('policyOutput').value = markdown;
+        }
+
+        function copyPolicyToClipboard() {
+            const copyText = document.getElementById('policyOutput');
+            copyText.select();
+            document.execCommand("copy");
+            alert("¡Política copiada al portapapeles!");
+        }
+
+        // 5. Acordeón F.A.Q.
+        function toggleFaq(index) {
+            const answer = document.getElementById(`faqAnswer${index}`);
+            const icon = document.getElementById(`faqIcon${index}`);
+
+            if (answer.classList.contains('hidden')) {
+                answer.classList.remove('hidden');
+                icon.style.transform = 'rotate(180deg)';
+            } else {
+                answer.classList.add('hidden');
+                icon.style.transform = 'rotate(0deg)';
+            }
+        }
+
+        // Inicialización
+        updatePricing();
+        updateGeneratedPolicy();
+    </script>
+</body>
+
+</html>
